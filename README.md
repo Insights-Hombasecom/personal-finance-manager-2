@@ -57,7 +57,8 @@ Ready to switch to MySQL or PostgreSQL by updating application.properties.
 ---
 
 ## 📁 Project Structure
-textsrc/main/java/com/bundlab/finance/
+```text
+src/main/java/com/bundlab/finance/
 ├── controller/          # MVC Controllers
 ├── model/               # JPA Entities
 ├── repository/          # Spring Data JPA Repositories
@@ -67,7 +68,7 @@ textsrc/main/java/com/bundlab/finance/
 src/main/resources/
 ├── templates/           # Thymeleaf HTML pages
 └── application.properties
-
+```
 ---
 
 ## 🔮 Future Enhancements (Planned)
